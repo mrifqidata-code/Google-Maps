@@ -249,6 +249,11 @@
       "date": "2026-12-01",
       "rating": 4.8,
       "count": 88
+    },
+    {
+      "date": "2026-12-03",
+      "rating": 4.8,
+      "count": 88
     }
   ],
   "ChIJlWCdgmXlaS4Rd22jM9sakjU": [
@@ -499,6 +504,11 @@
     },
     {
       "date": "2026-12-01",
+      "rating": 4.9,
+      "count": 36
+    },
+    {
+      "date": "2026-12-03",
       "rating": 4.9,
       "count": 36
     }
@@ -753,6 +763,11 @@
       "date": "2026-12-01",
       "rating": 4.8,
       "count": 66
+    },
+    {
+      "date": "2026-12-03",
+      "rating": 4.8,
+      "count": 66
     }
   ],
   "ChIJv5sOUIoDai4Rnt6pqqcJ4wY": [
@@ -1003,6 +1018,11 @@
     },
     {
       "date": "2026-12-01",
+      "rating": 5,
+      "count": 16
+    },
+    {
+      "date": "2026-12-03",
       "rating": 5,
       "count": 16
     }
@@ -1257,6 +1277,11 @@
       "date": "2026-12-01",
       "rating": 4.9,
       "count": 26
+    },
+    {
+      "date": "2026-12-03",
+      "rating": 4.9,
+      "count": 26
     }
   ],
   "ChIJodkZ3y_xaS4R8l_mHsQwP4s": [
@@ -1442,6 +1467,11 @@
     },
     {
       "date": "2026-12-01",
+      "rating": 4.8,
+      "count": 17
+    },
+    {
+      "date": "2026-12-03",
       "rating": 4.8,
       "count": 17
     }
