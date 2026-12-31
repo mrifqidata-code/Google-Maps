@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T03:32:07Z",
-  "date": "2026-12-30",
+  "updated_at": "2026-12-31T03:42:39Z",
+  "date": "2026-12-31",
   "centers": [
     {
       "rating": 4.7,
       "user_rating_count": 93,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJQQN7TQHzaS4RLzQQ4w19Fvg",
       "name": "Sparks Swim - Kalimalang",
@@ -15,7 +15,7 @@
     {
       "rating": 4.7,
       "user_rating_count": 47,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJlWCdgmXlaS4Rd22jM9sakjU",
       "name": "Sparks Swim - Pamulang",
@@ -25,7 +25,7 @@
     {
       "rating": 4.8,
       "user_rating_count": 70,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJ4br5D0z_aS4RtgiitKkVQwk",
       "name": "Sparks Swim - Karawaci",
@@ -34,8 +34,8 @@
     },
     {
       "rating": 4.8,
-      "user_rating_count": 21,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "user_rating_count": 22,
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJodkZ3y_xaS4R8l_mHsQwP4s",
       "name": "Sparks Swim - Bintaro Utown",
@@ -45,7 +45,7 @@
     {
       "rating": 5,
       "user_rating_count": 21,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJv5sOUIoDai4Rnt6pqqcJ4wY",
       "name": "Sparks Swim - Taman Palem",
@@ -55,7 +55,7 @@
     {
       "rating": 4.9,
       "user_rating_count": 27,
-      "last_fetched": "2026-12-30T03:32:07Z",
+      "last_fetched": "2026-12-31T03:42:39Z",
       "error": null,
       "place_id": "ChIJsyqvhgmLaS4RcIPPBVvkLYM",
       "name": "Sparks Swim - Harapan Indah",
